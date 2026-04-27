@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+  }
+  
+  /* CONTAINER */
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  /* HEADER */
+  .header {
+    background: #1f3b6d;
+    padding: 20px 0;
+    color: white;
+  }
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
+  
+  /* HERO */
+  .hero {
+    position: relative;
+  }
+  
+  .hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+  }
+  
+  .hero-content {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+    color: white;
+  }
+  
+  .hero-content h1 {
+    font-size: 32px;
+    max-width: 500px;
+    margin-bottom: 15px;
+  }
+  
+  .hero-content button {
+    background: #1f3b6d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  /* DESCRIÇÃO */
+  .descricao {
+    padding: 80px 0;
+    text-align: center;
+    background: #ddd;
+  }
+  
+  /* CARDS */
+  .cards-section {
+    padding: 60px 0;
+    text-align: center;
+  }
+  
+  .cards-section h2 {
+    margin-bottom: 40px;
+  }
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .card {
+    width: 200px;
+    height: 200px;
+    background: black;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* LOCALIZAÇÃO */
+  .localizacao {
+    padding: 80px 0;
+  }
+  
+  .local-grid {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+  }
+  
+  .mapa {
+    width: 100%;
+    height: 250px;
+    background: gray;
+  }
+  
+  .info h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  .info button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: black;
+    color: white;
+    border: none;
+  }
+  
+  /* FOOTER */
+  .footer {
+    padding: 30px;
+    text-align: center;
+  }
+  @media (max-width: 768px) {
+    .menu {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .hero-content {
+      top: 25%;
+      left: 5%;
+    }
+  
+    .hero-content h1 {
+      font-size: 22px;
+    }
+  
+    .cards {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .local-grid {
+      flex-direction: column;
+    }
+  }
